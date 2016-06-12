@@ -1,0 +1,1 @@
+# En este proyecto se utiliza el Google Java Style
