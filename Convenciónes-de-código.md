@@ -9,14 +9,14 @@
 4.- Aquí les muestro algunas partes que son importantes y **si o sí deben aplicarlas**.
 **-Identación:** +2 espacios al término de un bloque, además fijense en el ejemplo como se abren y cierran las llaves.
 
-_return new MyClass() {_
-  _@Override public void method() {_
-    _if (condition()) {_
-      _try {_
-        _something();_
-      _} catch (ProblemException e) {_
-        _recover();_
-      _}_
-    _}_
-  _}_
-_};_
+return new MyClass() {
+  @Override public void method() {
+    if (condition()) {
+      try {
+        something();
+      } catch (ProblemException e) {
+        recover();
+      }
+    }
+  }
+};
