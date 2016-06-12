@@ -34,3 +34,15 @@ return new MyClass() {
 ```java
 sendMessage 
 ```
+* **Saltos de línea:** No dejen demasiados espacios entre una línea y otra, evitar el siguiente ejemplo.
+```java
+public class HolaMundo{
+
+
+  public void sendMessage(){
+
+
+      Systen.out.println("HolaMundo");
+  }
+}
+```
