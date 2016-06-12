@@ -46,3 +46,7 @@ public class HolaMundo{
   }
 }
 ```
+* **Declaraciòn de Variables:** Utilizar una variable por declaración, evitar el siguiente ejemplo.  
+```java
+int a,b,c;
+```
