@@ -8,7 +8,7 @@
 
 4.- Aquí les muestro algunas partes que son importantes y **si o sí deben aplicarlas**.
 
-**-Identación:** +2 espacios al término de un bloque, además fijense en el ejemplo como se abren y cierran las llaves.
+*Identación:** +2 espacios al término de un bloque, además fijense en el ejemplo como se abren y cierran las llaves.
 ```java
 return new MyClass() {
   @Override public void method() {
