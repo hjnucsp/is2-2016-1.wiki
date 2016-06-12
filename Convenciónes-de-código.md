@@ -23,10 +23,14 @@ return new MyClass() {
 };
 ```
 
-* Comentarios: Pueden elegir cualquiera de estos, (no dejen comentarios que estan por gusto en su còdigo).
+* Comentarios: Pueden elegir cualquiera de estos, (no dejen comentarios que están por gusto en su código).
 ```java
 /*
  * This is          // And so           /* Or you can
  * okay.            // is this.          * even do this. */
  */
+```
+* Nombre de los métodos: Los métodos comunmente son verbos y deben comenzar con una letra minúscula y cada palabra subsiguiente con una letra mayúscula.
+```java
+sendMessage 
 ```
