@@ -8,7 +8,7 @@
 
 4.- Aquí les muestro algunas partes que son importantes y **si o sí deben aplicarlas**.
 
-* Identación: +2 espacios al término de un bloque, además fijense en el ejemplo como se abren y cierran las llaves.
+* **Identación:** +2 espacios al término de un bloque, además fijense en el ejemplo como se abren y cierran las llaves.
 ```java
 return new MyClass() {
   @Override public void method() {
@@ -23,14 +23,14 @@ return new MyClass() {
 };
 ```
 
-* Comentarios: Pueden elegir cualquiera de estos, (no dejen comentarios que están por gusto en su código).
+* **Comentarios:** Pueden elegir cualquiera de estos, (no dejen comentarios que están por gusto en su código).
 ```java
 /*
  * This is          // And so           /* Or you can
  * okay.            // is this.          * even do this. */
  */
 ```
-* Nombre de los métodos: Los métodos comunmente son verbos y deben comenzar con una letra minúscula y cada palabra subsiguiente con una letra mayúscula.
+* **Nombre de los métodos:** Los métodos comunmente son verbos y deben comenzar con una letra minúscula y cada palabra subsiguiente con una letra mayúscula.
 ```java
 sendMessage 
 ```
